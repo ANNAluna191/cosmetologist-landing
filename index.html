@@ -50,15 +50,81 @@
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
-          <div class="glass-card">
-            <div class="glass-highlight"></div>
-            <ul class="hero-points">
-              <li><span>12–18</span>лечение акне и постакне</li>
-              <li><span>25–35</span>сияние и профилактика</li>
-              <li><span>35–45</span>тонус и чёткий овал</li>
-              <li><span>45–55</span>плотность и лифтинг-эффект</li>
-            </ul>
+          <div class="visual-card">
+            <svg class="dna-art" viewBox="0 0 460 590" preserveAspectRatio="xMidYMid slice" role="presentation">
+              <defs>
+                <linearGradient id="dnaCardBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#FBF8F4" />
+                  <stop offset=".55" stop-color="#EFEAE1" />
+                  <stop offset="1" stop-color="#D9E1D1" />
+                </linearGradient>
+                <linearGradient id="dnaStrandA" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#93A185" />
+                  <stop offset=".5" stop-color="#6F7F63" />
+                  <stop offset="1" stop-color="#4F5F47" />
+                </linearGradient>
+                <linearGradient id="dnaStrandB" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#DCC8BF" />
+                  <stop offset=".5" stop-color="#B7A99A" />
+                  <stop offset="1" stop-color="#8B7B6C" />
+                </linearGradient>
+                <radialGradient id="dnaAura" cx=".5" cy=".5" r=".5">
+                  <stop offset="0" stop-color="#B9C4AE" stop-opacity=".55" />
+                  <stop offset=".55" stop-color="#E7D8D1" stop-opacity=".2" />
+                  <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="dnaDrop" cx=".35" cy=".28" r=".75">
+                  <stop offset="0" stop-color="#FFFFFF" stop-opacity=".95" />
+                  <stop offset=".45" stop-color="#EEF2E9" stop-opacity=".55" />
+                  <stop offset="1" stop-color="#A9B49D" stop-opacity=".18" />
+                </radialGradient>
+                <filter id="dnaSoftBlur"><feGaussianBlur stdDeviation="18" /></filter>
+                <filter id="dnaAuraBlur"><feGaussianBlur stdDeviation="26" /></filter>
+              </defs>
+
+              <rect width="460" height="590" fill="url(#dnaCardBg)" />
+
+              <g opacity=".55" filter="url(#dnaSoftBlur)">
+                <circle cx="365" cy="115" r="120" fill="#FFFFFF" opacity=".75" />
+                <circle cx="86" cy="420" r="105" fill="#E7D8D1" opacity=".7" />
+                <circle cx="330" cy="455" r="90" fill="#B9C4AE" opacity=".45" />
+              </g>
+
+              <g opacity=".18" stroke="#FFFFFF" stroke-width="1.2" fill="none">
+                <path d="M-20 170C90 130 150 220 250 175S410 120 480 165" />
+                <path d="M-30 205C80 165 155 255 260 210S420 155 485 200" />
+                <path d="M-10 500C110 455 170 535 280 490S420 450 470 480" />
+              </g>
+
+              <ellipse cx="230" cy="320" rx="128" ry="238" fill="url(#dnaAura)" filter="url(#dnaAuraBlur)" opacity=".5" />
+              <g id="dnaHelix"></g>
+
+              <g fill="url(#dnaDrop)">
+                <ellipse cx="116" cy="238" rx="8" ry="11" transform="rotate(-18 116 238)" />
+                <ellipse cx="350" cy="386" rx="7" ry="10" transform="rotate(16 350 386)" />
+                <circle cx="144" cy="452" r="3.5" />
+                <circle cx="332" cy="176" r="3" />
+              </g>
+
+              <g fill="#FFFFFF" opacity=".8">
+                <circle cx="113" cy="234" r="2" />
+                <circle cx="348" cy="382" r="1.8" />
+                <circle cx="330" cy="173" r="1.2" />
+              </g>
+            </svg>
+            <div class="visual-card__glass"></div>
+            <div class="visual-card__caption">
+              <span></span>
+              диагностика → причина → план
+            </div>
           </div>
+
+          <ul class="hero-points">
+            <li><span>12–18</span>лечение акне и постакне</li>
+            <li><span>25–35</span>сияние и профилактика</li>
+            <li><span>35–45</span>тонус и чёткий овал</li>
+            <li><span>45–55</span>плотность и лифтинг-эффект</li>
+          </ul>
         </div>
       </div>
     </section>
